@@ -1,6 +1,6 @@
 # Jason Wang（dreaminate）
 
-做量化研究和 AI Agent 的工具与平台。
+热爱量化研究、开发 AI Agent 的工具与平台。
 
 ## 联系
 
